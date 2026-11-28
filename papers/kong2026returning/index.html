@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Returning the First Step to the Policy: Repairing the First-Step Bias of Multistart Neural Solvers on Selective Routing</title>
+  <meta name="citation_title" content="Returning the First Step to the Policy: Repairing the First-Step Bias of Multistart Neural Solvers on Selective Routing">
+  <meta name="citation_author" content="Yangzhe Kong">
+  <meta name="citation_author" content="Yanyuan Mo">
+  <meta name="citation_publication_date" content="2026/11/27">
+  <meta name="citation_journal_title" content="Transactions on Machine Learning Research">
+  <meta name="citation_issn" content="2835-8856">
+  <meta name="citation_pdf_url" content="https://yanko96.github.io/papers/kong2026returning/kong2026returning.pdf">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body class="paper-page">
+  <main class="container">
+    <nav class="breadcrumb">
+      <a href="../../">&larr; Yangzhe Kong</a>
+    </nav>
+
+    <header class="paper-header">
+      <h1>Returning the First Step to the Policy: Repairing the First-Step Bias of Multistart Neural Solvers on Selective Routing</h1>
+      <p class="paper-authors">Yangzhe Kong, Yanyuan Mo</p>
+      <p class="paper-venue">Transactions on Machine Learning Research, 2026</p>
+      <div class="paper-actions">
+        <a class="btn-link" href="kong2026returning.pdf">PDF</a>
+        <a class="btn-link" href="https://openreview.net/forum?id=KfzwYcSe7I">OpenReview</a>
+        <a class="btn-link" href="https://github.com/Yanko96/Returning-the-First-Step-to-the-Policy">Code</a>
+      </div>
+    </header>
+
+    <section class="abstract-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <p>Multistart decoding in POMO (Policy Optimization with Multiple Optima), as implemented in RL4CO, fixes the start node outside the policy with zero log-probability. On selective routing problems such as orienteering (OP) and prize-collecting TSP (PCTSP), where the solver decides which nodes to visit, this hurts low-budget decoding. Our method, selection-aware starts (SAS), restores the first-step learning signal with a single 128-parameter linear head. With backbone and shared baseline unchanged, the head can also be fitted to frozen POMO checkpoints, with results within seed noise of joint training. On OP50, SAS cuts the one-shot gap (one rollout per instance) from 11.9% for POMO's greedy decode to 3.8% with full-budget performance unchanged, and its advantage over random starts carries over to PCTSP50. A hand-crafted start rule reaches 4.7% on the same POMO checkpoints, recovering most of the gain on OP50, while a reimplemented POMO+ with a start agent about 1,700 times larger reaches a one-shot gap of 2.6% against SAS's 3.9% on the same three seeds. On TSP and CVRP, where starts are interchangeable or nearly so, SAS brings no benefit. To gauge whether the start matters, we introduce a model-free start-stakes measure, the share of achievable value lost to a random feasible start, computed before training by classical local search. Its level depends on the solvers used to compute it, and as defined the measure does not track the start value (the gain of the best feasible start over a random one) across instance sizes. Across five OP50 length budgets the head captures 0.72 to 0.75 of the start value, and 0.51 when trained at n = 500. Under distribution shift the start value remains while capture falls, and the one-shot advantage halves on OP100 and vanishes on OPLib, where classical construction leads by 15 to 21 points on instances with up to 300 nodes.</p>
+    </section>
+
+    <section class="bibtex-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX</h2>
+      <pre class="bibtex"><code>@article{kong2026returning,
+  title={Returning the First Step to the Policy: Repairing the First-Step Bias of Multistart Neural Solvers on Selective Routing},
+  author={Yangzhe Kong and Yanyuan Mo},
+  journal={Transactions on Machine Learning Research},
+  issn={2835-8856},
+  year={2026},
+  url={https://openreview.net/forum?id=KfzwYcSe7I}
+}</code></pre>
+    </section>
+
+    <footer class="paper-footer">
+      Copyright &copy; 2026 The Authors. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+    </footer>
+  </main>
+</body>
+</html>
